@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Gourmet Sénégalais - Restaurant</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- style css -->
+     <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Section en-tête -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">Le Gourmet Sénégalais</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#apropos">À propos de nous</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section héros -->
+    <section id="accueil" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 mb-4">Bienvenue au Gourmet Sénégalais</h1>
+            <p class="lead mb-4">Découvrez l'art de la cuisine sénégalais dans un cadre élégant et chaleureux</p>
+            <a href="#menu" class="btn btn-gold btn-lg">Découvrir notre menu</a>
+        </div>
+    </section>
+
+    <!-- Section menu -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Notre Menu</h2>
+            <div class="row g-4">
+                <!-- Élément de menu 1 -->
+                <div class="col-md-4">
+                    <div class="card menu-item h-100">
+                        <img src="images/img2.avif" alt="Salade fraîche">
+                        <div class="card-body">
+                            <h5 class="card-title">Salade Méditerranéenne</h5>
+                            <p class="card-text">Une délicieuse salade composée de légumes frais, de fromage de chèvre et d'une vinaigrette maison.</p>
+                            <p class="card-text"><strong>3.000 CFA</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Élément de menu 2 -->
+                <div class="col-md-4">
+                    <div class="card menu-item h-100">
+                        <img src="images/img3.avif" alt="Steak frites">
+                        <div class="card-body">
+                            <h5 class="card-title">Entrecôte Grillée</h5>
+                            <p class="card-text">Une entrecôte de bœuf charolaise grillée à la perfection, servie avec des frites maison et une sauce au poivre.</p>
+                            <p class="card-text"><strong>15.000 CFA</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Élément de menu 3 -->
+                <div class="col-md-4">
+                    <div class="card menu-item h-100">
+                        <img src="images/img4.avif" class="card-img-top" alt="Dessert gourmand">
+                        <div class="card-body">
+                            <h5 class="card-title">Fondant au Chocolat</h5>
+                            <p class="card-text">Un dessert incontournable : cœur coulant au chocolat noir, accompagné d'une boule de glace vanille.</p>
+                            <p class="card-text"><strong>7.000 CFA</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos de nous -->
+    <section id="apropos" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid about-img" alt="Intérieur du restaurant">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="mb-4">À propos de nous</h2>
+                    <p>Fondé en 2021, Le Gourmet Sénégalais incarne l'excellence de la cuisine sénégalaise dans un cadre élégant et chaleureux. Notre chef, Moussa Diop , formé dans les plus grandes maisons parisiennes, propose une cuisine raffinée mettant en valeur les produits frais et de saison.</p>
+                    <p>Notre restaurant s'engage à offrir une expérience culinaire unique, alliant tradition et créativité. Nous sélectionnons rigoureusement nos fournisseurs pour garantir la qualité et l'authenticité de chaque plat.</p>
+                    <p>Que ce soit pour un dîner romantique, un déjeuner d'affaires ou une célébration familiale, notre équipe dévouée s'engage à rendre votre expérience mémorable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Contactez-nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-gold">Envoyer</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p>&copy; 2023 Le Gourmet Sénégalais. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
